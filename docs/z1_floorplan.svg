@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="800" height="600">
+  <rect x="0" y="0" width="400" height="300" fill="#0b1020" stroke="#7aa2f7" stroke-width="2"/>
+  <text x="12" y="18" fill="#c0caf5" font-family="monospace" font-size="12">Z1 v0.1 AI Accelerator — educational floorplan</text>
+  <rect x="30" y="40" width="80" height="100" fill="#1a3a4a" stroke="#7dcfff"/>
+  <text x="40" y="90" fill="#7dcfff" font-family="monospace" font-size="10">SRAM A</text>
+  <rect x="30" y="160" width="80" height="100" fill="#1a3a4a" stroke="#7dcfff"/>
+  <text x="40" y="210" fill="#7dcfff" font-family="monospace" font-size="10">SRAM B</text>
+  <rect x="130" y="30" width="160" height="40" fill="#3a2a1a" stroke="#e0af68"/>
+  <text x="145" y="54" fill="#e0af68" font-family="monospace" font-size="10">CONTROLLER</text>
+  <g fill="#1a2a4a" stroke="#bb9af7">
+    <rect x="130" y="90" width="28" height="28"/><rect x="162" y="90" width="28" height="28"/>
+    <rect x="194" y="90" width="28" height="28"/><rect x="226" y="90" width="28" height="28"/>
+    <rect x="130" y="122" width="28" height="28"/><rect x="162" y="122" width="28" height="28"/>
+    <rect x="194" y="122" width="28" height="28"/><rect x="226" y="122" width="28" height="28"/>
+    <rect x="130" y="154" width="28" height="28"/><rect x="162" y="154" width="28" height="28"/>
+    <rect x="194" y="154" width="28" height="28"/><rect x="226" y="154" width="28" height="28"/>
+    <rect x="130" y="186" width="28" height="28"/><rect x="162" y="186" width="28" height="28"/>
+    <rect x="194" y="186" width="28" height="28"/><rect x="226" y="186" width="28" height="28"/>
+  </g>
+  <text x="145" y="250" fill="#bb9af7" font-family="monospace" font-size="10">4x4 INT8 MAC ARRAY</text>
+  <rect x="300" y="90" width="70" height="140" fill="#1a3a2a" stroke="#9ece6a"/>
+  <text x="308" y="155" fill="#9ece6a" font-family="monospace" font-size="10">SRAM C</text>
+  <rect x="300" y="30" width="70" height="40" fill="#3a1a2a" stroke="#f7768e"/>
+  <text x="318" y="54" fill="#f7768e" font-family="monospace" font-size="10">ReLU</text>
+</svg>

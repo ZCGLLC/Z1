@@ -1,0 +1,12 @@
+build/
+**/__pycache__/
+*.pyc
+*.vcd
+*.fst
+obj_dir/
+.pytest_cache/
+*.egg-info/
+.venv/
+synth/z1_netlist.v
+synth/z1_netlist.json
+*.gds
