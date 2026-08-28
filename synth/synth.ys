@@ -1,0 +1,26 @@
+# Yosys synthesis for Z1 v0.1 (generic standard-cell mapping).
+# Memories are left unmapped so the report reflects control + MAC logic
+# separately from SRAM arrays that would be compiled macros on silicon.
+
+read_verilog -sv -I rtl \
+    rtl/z1_mac.sv \
+    rtl/z1_processing_element.sv \
+    rtl/z1_activation.sv \
+    rtl/z1_memory.sv \
+    rtl/z1_matrix_array.sv \
+    rtl/z1_controller.sv \
+    rtl/z1_top.sv
+
+hierarchy -check -top z1_top
+proc
+opt
+fsm
+opt
+memory -nomap
+opt
+techmap
+opt
+stat -width
+tee -o build/synth/z1_stats.txt stat -width
+write_verilog -noattr build/synth/z1_netlist.v
+write_json build/synth/z1_netlist.json

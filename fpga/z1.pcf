@@ -1,0 +1,16 @@
+# Z1 FPGA notes (v0.1)
+#
+# This RTL is synthesizable. Without a physical board in the $0 flow the
+# FPGA path is prepared, not executed on hardware.
+#
+# Suggested open-source target: Lattice iCE40-HX8K or ECP5 with nextpnr.
+#
+#   yosys -p "read_verilog -sv -I rtl rtl/*.sv; synth_ice40 -top z1_top -json z1.json"
+#   nextpnr-ice40 --hx8k --json z1.json --pcf fpga/z1.pcf --asc z1.asc
+#   icepack z1.asc z1.bin
+#
+# Host connectivity on a real board would replace the MMIO testbench with
+# UART or SPI, still using the same z1_top register map.
+
+set_io clk 21
+set_io rst_n 22

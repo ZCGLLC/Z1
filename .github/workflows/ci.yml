@@ -1,0 +1,23 @@
+name: z1-ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  sim:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y verilator yosys python3-pytest python3-numpy
+      - name: RTL testbench
+        run: make sim
+      - name: Python tests
+        run: make test-py
+      - name: Demo + bench
+        run: make demo bench
+      - name: Synthesis
+        run: make synth gds
