@@ -51,6 +51,7 @@ print(np.array_equal(C, A.astype(np.int32) @ B.astype(np.int32)))
 
 | Piece | Location |
 |-------|----------|
+| Founder guide (start here if you are not a chip engineer) | [docs/FOUNDER_GUIDE.md](docs/FOUNDER_GUIDE.md) |
 | Architecture spec | [docs/SPECIFICATION.md](docs/SPECIFICATION.md) |
 | RTL | [`rtl/`](rtl/) |
 | Verilator C API + testbench | [`sim/`](sim/), [`tb/`](tb/) |

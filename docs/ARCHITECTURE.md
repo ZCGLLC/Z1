@@ -1,5 +1,7 @@
 # Z1 Architecture
 
+For a non-engineer walkthrough of the whole repo, see [FOUNDER_GUIDE.md](FOUNDER_GUIDE.md).
+
 ## Why this dataflow
 
 AI inference is dominated by dense matrix multiplication. A conventional
